@@ -1,4 +1,4 @@
-joblin
+joblib
 pandas
 numpy
 scikit-learn
